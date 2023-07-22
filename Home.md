@@ -18,15 +18,14 @@
 
 
 ---
-title: Animal
+title: Bank example
 ---
-
 classDiagram
-    class Animal{
-      +int age
-      +String gender
-
-   }
+    class BankAccount
+    BankAccount : +String owner
+    BankAccount : +Bigdecimal balance
+    BankAccount : +deposit(amount)
+    BankAccount : +withdrawal(amount)
 
 
 
