@@ -15,6 +15,15 @@
 # 工具-UML图
 
 ## 类的UML表示 
+
+```mermaid
+  flowchart  TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+
+
 ##  类的关系
 ### 关联关系
 
