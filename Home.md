@@ -16,12 +16,15 @@
 
 ## 类的UML表示 
 
+Here is a simple flow chart:
+
 ```mermaid
-  flowchart  TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 
 
 ##  类的关系
