@@ -16,22 +16,31 @@
 
 ## 类的UML表示 
 
+在UML图中，类使用类名、属性、方法和带有矩形框表示。如下图，类名为BankAccount(银行账户），属性为 owner(开户人)，balance(账户余额），方法为存款方法 deposit(amount)、取款方法 withdrawal(amount)。
+
+```mermaid
 classDiagram
-Class01 <|-- AveryLongClass : Cool
-<<Interface>> Class01
-Class09 --> C2 : Where am I?
-Class09 --* C3
-Class09 --|> Class07
-Class07 : equals()
-Class07 : Object[] elementData
-Class01 : size()
-Class01 : int chimp
-Class01 : int gorilla
-class Class10 {
-  <<service>>
-  int id
-  size()
-}
+    class BankAccount{
+       +owner: String
+       -balance: BigDecimal
+       +deposit(amount): void
+       +withdrawal(amount): BigDecimal
+    }
+
+```
+
+可见性
+*  \+ public 
+*    \- private 
+*    \# protected 
+*    ~ package/internal(默认) 
+
+属性的表示： 可见性 名称 :类型 [= 缺省值]  
+方法的表示： 可见性 名称(参数列表) :[返回类型]
+
+> 注意：  
+> 1.中括号中的内容表示是可选的  
+> 2.也有将类型放在变量名前面，返回值类型放在方法名前面  
 
 
 
