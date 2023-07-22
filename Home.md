@@ -33,7 +33,11 @@ classDiagram
 *  \+ public 
 *    \- private 
 *    \# protected 
-*    ~ package/internal(默认) 
+*    ~ package/internal
+
+~ 表示 <> ，eg: List\~Integer\~ position  List\<Integer\>  
+\* 表示 Abstract eg: someAbstractMethod()* or someAbstractMethod() int*  abstrac someAbstracMethod()  
+\$ 表示 static eg: someStaticMethod()$ or someStaticMethod() String$
 
 属性的表示： 可见性 名称 :类型 [= 缺省值]  
 方法的表示： 可见性 名称(参数列表) :[返回类型]
@@ -42,11 +46,53 @@ classDiagram
 > 1.中括号中的内容表示是可选的  
 > 2.也有将类型放在变量名前面，返回值类型放在方法名前面  
 
-
-
-
 ##  类的关系
+
 ### 关联关系
+
+关联关系是对象间的一种引用关系。用于表示一类对象与另一类对象之前的关系，关联又可以分为单向关联，双向关联，自关联。
+
+1. 单向关联
+
+```mermaid
+classDiagram
+    class Customer{
+       -address :Address
+    }
+
+    class Address
+    Customer --> Address
+
+
+```
+
+
+2. 双向关联
+
+```mermaid
+classDiagram
+    class Customer{
+      -products :List<Product>
+    }
+    class Product{
+      -customer :Customer
+    }
+    Customer -- Product
+
+```
+
+
+
+3. 自关联
+
+```mermaid
+classDiagram
+   class Node{
+     -subNode :Node
+   }
+   Node --> Node
+
+```
 
 ### 聚合关系
 
