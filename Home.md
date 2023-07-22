@@ -16,15 +16,19 @@
 
 ## 类的UML表示 
 
-Here is a simple flow chart:
 
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+---
+title: Animal
+---
+
+classDiagram
+    class Animal{
+      +int age
+      +String gender
+
+   }
+
+
 
 
 ##  类的关系
