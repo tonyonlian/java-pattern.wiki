@@ -16,7 +16,6 @@
 
 ## 类的UML表示 
 
-
 ---
 title: Bank example
 ---
