@@ -129,6 +129,9 @@ classDiagram
 
 ### 依赖关系(Dependency)
 
+依赖关系是一种使用关系，是对象间耦合最弱的一种关系，是临时性关系。代码某个类通过局部变更，方法参数，或对静态访求的调用来访问另一个类（被依赖类）的功能访求完成一些职责。  
+UML图使用虚线表示，箭头指向被依赖的类 
+
 ```mermaid
 classDiagram
    class Driver{
@@ -139,7 +142,7 @@ classDiagram
        +move() :void
    }
 
-   Driver <.. Car
+   Driver ..> Car
 ```
 
 ### 继承关系(Inheritance)
