@@ -96,13 +96,100 @@ classDiagram
 
 ### 聚合关系(Aggregation)
 
+```mermaid
+classDiagram
+  class University{
+      -teas :List<Teacher>
+  }
+  class Teacher{
+      -name :String
+      +teach() :void
+  }
+
+  University o-- Teacher
+
+
+```
+
 ### 组合关系(Composition)
+
+```mermaid
+
+classDiagram
+   class Head{
+      -mouth :Mouth
+   }
+   class Mouth{
+      +eat() :void
+   }
+
+   Head *-- Mouth
+
+```
 
 ### 依赖关系(Dependency)
 
+```mermaid
+classDiagram
+   class Driver{
+       -name :String
+       +drive(Car car) : void
+   }
+   class Car{
+       +move() :void
+   }
+
+   Driver <.. Car
+```
+
 ### 继承关系(Inheritance)
 
+```mermaid
+classDiagram
+  class Person{
+     -name :String
+     -age :int
+     +speak() :void
+  }
+
+  class Student{
+     -stuNo :String
+     +study() :void
+  }
+
+  class Teacher{
+     -teaNo :String
+     +teach() :void
+
+  }
+
+  Teacher --|> Person
+  Student --|> Person
+```
+
 ### 实现关系(Realization)
+
+```mermaid
+
+classDiagram
+   class Vehicle{
+      <<inteface>>
+      +move() :void
+   }
+
+   class Car{
+      +move() :void
+   }
+
+   class Ship{
+      +move() :void
+   }
+
+   Ship ..|> Vehicle
+   Car ..|> Vehicle
+
+
+```
 
 # 指导-软件设计原则
 
