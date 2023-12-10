@@ -57,7 +57,7 @@ classDiagram
 ```mermaid
 classDiagram
     class Customer{
-       -address Address
+       - Address address 
     }
 
     class Address
@@ -72,10 +72,10 @@ classDiagram
 ```mermaid
 classDiagram
     class Customer{
-      -products :List<Product>
+      - List<Product> products
     }
     class Product{
-      -customer :Customer
+      - Customer customer
     }
     Customer -- Product
 
@@ -88,7 +88,7 @@ classDiagram
 ```mermaid
 classDiagram
    class Node{
-     -subNode :Node
+     - Node subNode
    }
    Node --> Node
 
@@ -99,11 +99,11 @@ classDiagram
 ```mermaid
 classDiagram
   class University{
-      -teas :List<Teacher>
+      - List<Teacher> teas
   }
   class Teacher{
-      -name :String
-      +teach() :void
+      - String name
+      + teach() void
   }
 
   University o-- Teacher
@@ -117,10 +117,10 @@ classDiagram
 
 classDiagram
    class Head{
-      -mouth :Mouth
+      -Mouth mouth
    }
    class Mouth{
-      +eat() :void
+      +eat() void
    }
 
    Head *-- Mouth
@@ -135,11 +135,11 @@ UML图使用虚线表示，箭头指向被依赖的类
 ```mermaid
 classDiagram
    class Driver{
-       -name :String
-       +drive(Car car) : void
+       - String name
+       +drive(Car car) void
    }
    class Car{
-       +move() :void
+       +move() void
    }
 
    Driver ..> Car
@@ -150,19 +150,19 @@ classDiagram
 ```mermaid
 classDiagram
   class Person{
-     -name :String
-     -age :int
-     +speak() :void
+     -String name
+     -int age
+     +speak() void
   }
 
   class Student{
-     -stuNo :String
-     +study() :void
+     -String stuNo
+     +study() void
   }
 
   class Teacher{
-     -teaNo :String
-     +teach() :void
+     -String teaNo
+     +teach() void
 
   }
 
@@ -177,15 +177,15 @@ classDiagram
 classDiagram
    class Vehicle{
       <<inteface>>
-      +move() :void
+      +move() void
    }
 
    class Car{
-      +move() :void
+      +move() void
    }
 
    class Ship{
-      +move() :void
+      +move() void
    }
 
    Ship ..|> Vehicle
@@ -213,6 +213,8 @@ classDiagram
        +getPrice() Double
        +getType() Integer
   }
+
+  
 
 
 
