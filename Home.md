@@ -213,6 +213,30 @@ classDiagram
        +getPrice() Double
        +getType() Integer
   }
+  
+  class EnglishCourde {
+      - String name
+      - Double price
+      - Integer type
+      + EnglishCourde(name,price,type)
+      +getName() String
+      +getPrice() Double
+      +getType() Integer
+  }
+
+   class SaleEnglishCourse {
+      - String name
+      - Double price
+      - Integer type
+      + SaleEnglishCourse (name,price,type)
+      +getPrice() Double
+     
+  }
+
+  ICource <|.. EnglishCourde 
+  EnglishCourde <.. SaleEnglishCourse 
+   
+
 
   
 
