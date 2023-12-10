@@ -245,7 +245,43 @@ classDiagram
 
 ```
 
-## 里氏代换原则
+## 里氏代换原则 [Liskov Substitution Principle， LSP]
+
+里氏替换原则是关于继承的一个原则，遵循里氏替换原则能更好的发挥继承作用，里氏替换原则是早在1988年，由麻省理工学院的一位姓里的女士（Barbara Liskov)提出来的。
+里氏替换原则：任何基类可以出现的地方，子类一定可以出现。也就是说，子类可以扩展父类的功能，但不能改变父类原有的功能。子类继承父类时，除了增加新的方法完成新的功能外，尽量不要重写父类方法。
+ 
+子类可以实现父类的抽象方法，但不能覆盖父类的非抽象方法
+
+子类可以有自己的个性
+
+【EXAMPLE】
+
+```mermaid
+classDiagram
+   class Rectangle{
+      - double length
+      - double width
+      + setLength(double length) void
+      + getLength() double
+      + setWidth(double width)
+      + getWidth() double
+   }
+
+   class Square{
+     + setWidth(double width) void
+     + setLength(double length) void
+
+   }
+
+   class RectangleDemo{
+      + prize(Rectangle rectangle) void
+      + printLengthAndWidth(Rectangle rectangele) void
+   }
+
+```
+
+
+
 ## 依赖倒转原则
 ## 接口隔离原则
 ## 迪类特法则
