@@ -205,12 +205,14 @@ classDiagram
 【EXAMPLE】
 
 ```mermaid
+
 classDiagram
-   class ICource
-   <<interface>> ICource
-   ICource : getName() : String
-   ICource : getPrice() : Double
-   ICource : getType() : Integer
+   class ICource{
+      <<interface>>
+       +getName() :String
+       +getPrice() :Double
+       +getType() :Integer
+  }
 
 
 
