@@ -209,9 +209,9 @@ classDiagram
 classDiagram
    class ICource{
       <<interface>>
-       +getName() :String
-       +getPrice() :Double
-       +getType() :Integer
+       +getName() String
+       +getPrice() Double
+       +getType() Integer
   }
 
 
