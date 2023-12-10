@@ -196,7 +196,27 @@ classDiagram
 
 # 指导-软件设计原则
 
-## 开闭原则
+## 开闭原则 [Open Closed Principle, OCP] 
+
+由勃兰特.梅耶（Bertrand Meyer)提出，他在1988年的著作《面向对象软件构造》中提出：软件实体应对扩展开放，对修改关闭（Software entities should be open for extension,but closed for modification)
+
+**对扩展开放，对修改关闭**  开闭原则是编程中的基础,最重要的设计原则。一个软件实体，如类、模块和函数应该对扩展开放，对修改关闭。用抽象构建框架，用实现扩展细节。当软件需求变体时，尽量通过扩展软件实体的行为来实现变化，而不是通过修改已有的代码来实现变化。编程中遵循其它原则，以及使用设计模式的目的是遵循开闭原则。
+
+【EXAMPLE】
+
+```mermaid
+classDiagram
+   class ICource
+   <<interface>> ICource
+   ICource : getName() : String
+   ICource : getPrice() : Double
+   ICource : getType() : Integer
+
+
+
+
+```
+
 ## 里氏代换原则
 ## 依赖倒转原则
 ## 接口隔离原则
