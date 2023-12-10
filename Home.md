@@ -234,7 +234,7 @@ classDiagram
   }
 
   ICource <|.. EnglishCourde 
-  EnglishCourde <.. SaleEnglishCourse 
+  EnglishCourde <|-- SaleEnglishCourse 
    
 
 
