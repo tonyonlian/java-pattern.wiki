@@ -21,10 +21,10 @@
 ```mermaid
 classDiagram
     class BankAccount{
-       +owner: String
-       -balance: BigDecimal
-       +deposit(amount): void
-       +withdrawal(amount): BigDecimal
+       + String owner 
+       - BigDecimal balance
+       +deposit(amount)  void
+       +withdrawal(amount) BigDecimal
     }
 
 ```
