@@ -57,7 +57,7 @@ classDiagram
 ```mermaid
 classDiagram
     class Customer{
-       -address :Address
+       -address Address
     }
 
     class Address
